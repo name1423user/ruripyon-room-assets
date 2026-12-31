@@ -1,0 +1,1 @@
+# ruripyon-room-assets
